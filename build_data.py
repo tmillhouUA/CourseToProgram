@@ -231,10 +231,13 @@ for c in ["LIS 540","LIS 640","LIS 671"]:
 for c in ["LIS 530","LIS 541","LIS 557","LIS 570","LIS 584","LIS 641","LIS 672","LIS 673","LIS 675","LIS 693","LIS 699"]:
     r("C-ARCH",c,"Elective (3 units)","restricted","Choose one")
 
-for c in ["CYBR 500","CYBR 501","CYBR 505","CYBR 660"]:
-    r("C-CYBR",c,"Core (12 units)","required","All four required")
-for c in ["CYBR 523","CYBR 525","CYBR 579","CYBR 626","CYBR 696","INFO 502","INFO 621"]:
-    r("C-CYBR",c,"Electives (6 units)","restricted","Choose two of seven")
+g, rule = "Core (12 units)", "All four core slots required"
+r("C-CYBR","CYBR 500",g,"either_or",rule,"Per the University catalog (CYBRCRTG), INFO 521 may be taken instead; the program webpage lists CYBR 500 only.")
+r("C-CYBR","INFO 521",g,"either_or",rule,"Alternative to CYBR 500, per the University catalog (CYBRCRTG). Not listed on the program webpage.")
+for c in ["CYBR 501","CYBR 505","CYBR 660"]:
+    r("C-CYBR",c,g,"required",rule)
+for c in ["CYBR 523","CYBR 525","CYBR 579","CYBR 605","CYBR 626","CYBR 692","CYBR 696","INFO 520","INFO 536","INFO 621","INFO 692"]:
+    r("C-CYBR",c,"Electives (6 units)","restricted","Choose two")
 
 for c in ["LIS 671","LIS 672"]:
     r("C-DCUR",c,"Required (6 units)","required","Both required")

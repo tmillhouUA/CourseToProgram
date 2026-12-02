@@ -3031,9 +3031,19 @@
    "course": "CYBR 500",
    "title": "Security Programming",
    "group": "Core (12 units)",
-   "role": "required",
-   "group_rule": "All four required",
-   "note": "",
+   "role": "either_or",
+   "group_rule": "All four core slots required",
+   "note": "Per the University catalog (CYBRCRTG), INFO 521 may be taken instead; the program webpage lists CYBR 500 only.",
+   "source": "Program webpage"
+  },
+  {
+   "program": "C-CYBR",
+   "course": "INFO 521",
+   "title": "Machine Learning",
+   "group": "Core (12 units)",
+   "role": "either_or",
+   "group_rule": "All four core slots required",
+   "note": "Alternative to CYBR 500, per the University catalog (CYBRCRTG). Not listed on the program webpage.",
    "source": "Program webpage"
   },
   {
@@ -3042,7 +3052,7 @@
    "title": "Principles of Cybersecurity",
    "group": "Core (12 units)",
    "role": "required",
-   "group_rule": "All four required",
+   "group_rule": "All four core slots required",
    "note": "",
    "source": "Program webpage"
   },
@@ -3052,7 +3062,7 @@
    "title": "AI Foundations in Cyber Operations",
    "group": "Core (12 units)",
    "role": "required",
-   "group_rule": "All four required",
+   "group_rule": "All four core slots required",
    "note": "",
    "source": "Program webpage"
   },
@@ -3062,7 +3072,7 @@
    "title": "Zero Trust Defensive Techniques",
    "group": "Core (12 units)",
    "role": "required",
-   "group_rule": "All four required",
+   "group_rule": "All four core slots required",
    "note": "",
    "source": "Program webpage"
   },
@@ -3072,7 +3082,7 @@
    "title": "Covert Python",
    "group": "Electives (6 units)",
    "role": "restricted",
-   "group_rule": "Choose two of seven",
+   "group_rule": "Choose two",
    "note": "",
    "source": "Program webpage"
   },
@@ -3082,7 +3092,7 @@
    "title": "Cyber Physical Systems",
    "group": "Electives (6 units)",
    "role": "restricted",
-   "group_rule": "Choose two of seven",
+   "group_rule": "Choose two",
    "note": "",
    "source": "Program webpage"
   },
@@ -3092,7 +3102,17 @@
    "title": "Cloud Security",
    "group": "Electives (6 units)",
    "role": "restricted",
-   "group_rule": "Choose two of seven",
+   "group_rule": "Choose two",
+   "note": "",
+   "source": "Program webpage"
+  },
+  {
+   "program": "C-CYBR",
+   "course": "CYBR 605",
+   "title": "AI Agents in Cyber Operations",
+   "group": "Electives (6 units)",
+   "role": "restricted",
+   "group_rule": "Choose two",
    "note": "",
    "source": "Program webpage"
   },
@@ -3102,7 +3122,17 @@
    "title": "Traffic Analysis",
    "group": "Electives (6 units)",
    "role": "restricted",
-   "group_rule": "Choose two of seven",
+   "group_rule": "Choose two",
+   "note": "",
+   "source": "Program webpage"
+  },
+  {
+   "program": "C-CYBR",
+   "course": "CYBR 692",
+   "title": "Directed Research",
+   "group": "Electives (6 units)",
+   "role": "restricted",
+   "group_rule": "Choose two",
    "note": "",
    "source": "Program webpage"
   },
@@ -3112,17 +3142,27 @@
    "title": "Advanced Topics in Cyber and Information Operations",
    "group": "Electives (6 units)",
    "role": "restricted",
-   "group_rule": "Choose two of seven",
+   "group_rule": "Choose two",
    "note": "",
    "source": "Program webpage"
   },
   {
    "program": "C-CYBR",
-   "course": "INFO 502",
-   "title": "Data Ethics",
+   "course": "INFO 520",
+   "title": "Ethical Issues in Information",
    "group": "Electives (6 units)",
    "role": "restricted",
-   "group_rule": "Choose two of seven",
+   "group_rule": "Choose two",
+   "note": "",
+   "source": "Program webpage"
+  },
+  {
+   "program": "C-CYBR",
+   "course": "INFO 536",
+   "title": "Data Science and Public Interests",
+   "group": "Electives (6 units)",
+   "role": "restricted",
+   "group_rule": "Choose two",
    "note": "",
    "source": "Program webpage"
   },
@@ -3132,7 +3172,17 @@
    "title": "Advanced Machine Learning Applications",
    "group": "Electives (6 units)",
    "role": "restricted",
-   "group_rule": "Choose two of seven",
+   "group_rule": "Choose two",
+   "note": "",
+   "source": "Program webpage"
+  },
+  {
+   "program": "C-CYBR",
+   "course": "INFO 692",
+   "title": "Directed Research",
+   "group": "Electives (6 units)",
+   "role": "restricted",
+   "group_rule": "Choose two",
    "note": "",
    "source": "Program webpage"
   },
