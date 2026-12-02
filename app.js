@@ -232,8 +232,18 @@ function renderFooter(code, result = null) {
   }
   document.getElementById("footer").innerHTML = `
     <p><strong>Spot an error or omission?</strong> Report it: ${links}</p>
-    <p>Data gathered ${esc(DATA.gathered)} from College of Information Science program pages and checklists.
-       The UA Academic Catalog is authoritative.</p>`;
+    <p>Data gathered ${esc(usDate(DATA.gathered))} from College of Information Science program pages and checklists.
+       The <a href="https://catalog.arizona.edu/" target="_blank" rel="noopener">UA Academic Catalog</a> is authoritative.</p>`;
+}
+
+/**
+ * "2026-11-20" -> "11/20/2026".
+ * Gotcha: new Date("2026-11-20") is read as midnight UTC, which in US time zones is the
+ * evening before, so it could display as 11/19. Splitting the string avoids that.
+ */
+function usDate(iso) {
+  const [y, m, d] = iso.split("-");
+  return `${m}/${d}/${y}`;
 }
 
 // ---------------------------------------------------------------- result cards
